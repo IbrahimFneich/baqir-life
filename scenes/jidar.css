@@ -1,0 +1,19 @@
+/* أمّه والجدار: a courtyard of Medina at midday. On wide screens the words are dark ink in a right-hand column over a
+   pale wash (the sunlit courtyard); on phones they sit on top over a dark scrim and the action keeps the lower half.
+   Reduced motion stacks them in dark boxes: light ink there. One breakpoint (640px), as in the canvas. */
+.jidar .stage { background: #d8c29c; }
+.jidar .jd-t { top: 9vh; max-width: min(100%, 31rem); }
+.jidar .jd-t::before { content: ""; position: absolute; z-index: -1; pointer-events: none; }
+.jidar .cap { font-size: clamp(1.15rem, 1vw + .7rem, 1.6rem); line-height: 1.95; }
+@media (min-width: 641px) {
+  .jidar .jd-t::before { inset: -22vh -6vw -16vh -12vw; background: radial-gradient(closest-side, rgba(248, 240, 222, .74), rgba(248, 240, 222, .36) 60%, rgba(248, 240, 222, 0)); }
+  .fx-on .jidar .cap { color: #24170e; text-shadow: 0 1px 12px rgba(255, 246, 228, .9); }
+  .fx-on .jidar .kick { color: #2d3a73; }
+  .fx-on .jidar .src { color: #6b4a1c; border-color: rgba(107, 74, 28, .5); }
+}
+@media (max-width: 640px) {
+  .jidar .jd-t { top: 10vh; left: 0; right: 0; max-width: 100%; }
+  .jidar .jd-t::before { inset: -12vh 0 -9vh; background: linear-gradient(to bottom, rgba(20, 16, 14, .88) 60%, rgba(20, 16, 14, 0)); }
+  .jidar .cap { font-size: 1.02rem; line-height: 1.85; }
+}
+html:not(.fx-on) .jidar .jd-t::before { display: none; }

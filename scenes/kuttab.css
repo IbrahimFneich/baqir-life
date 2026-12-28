@@ -1,0 +1,18 @@
+/* جابر والغلام: afternoon in Medina. On wide screens the words are dark ink in a right-hand column over a pale wash (the
+   bright courtyard, then the sunlit wall); on phones they sit on top over a dark scrim and the action keeps the lower
+   half. Reduced motion stacks them in dark boxes: light ink there. One breakpoint (640px), as in the canvas. */
+.kuttab .stage { background: #d8c29c; }
+.kuttab .kt-t { top: 8vh; max-width: min(100%, 33rem); }
+.kuttab .kt-t::before { content: ""; position: absolute; z-index: -1; pointer-events: none; }
+@media (min-width: 641px) {
+  .kuttab .kt-t::before { inset: -22vh -6vw -16vh -12vw; background: radial-gradient(closest-side, rgba(248, 240, 222, .72), rgba(248, 240, 222, .34) 60%, rgba(248, 240, 222, 0)); }
+  .fx-on .kuttab .cap { color: #24170e; text-shadow: 0 1px 12px rgba(255, 246, 228, .9); }
+  .fx-on .kuttab .kick { color: #2d3a73; }
+  .fx-on .kuttab .src { color: #6b4a1c; border-color: rgba(107, 74, 28, .5); }
+}
+@media (max-width: 640px) {
+  .kuttab .kt-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .kuttab .kt-t::before { inset: -6vh 0 -9vh; background: linear-gradient(to bottom, rgba(20, 16, 14, .88) 60%, rgba(20, 16, 14, 0)); }
+  .kuttab .cap { font-size: .95rem; line-height: 1.8; }
+}
+html:not(.fx-on) .kuttab .kt-t::before { display: none; }

@@ -1,0 +1,18 @@
+/* مع جدّه: a symbolic night among the tents. The note that the scene is inferred stays on screen for the whole scene, at
+   the top of the right-hand column; the quote comes under it. On phones both sit on top over a scrim and the camp keeps
+   the lower half. One breakpoint (640px), as in the canvas. */
+.khayma .stage { background: #05060c; }
+.khayma .ky-note { top: 9vh; max-width: min(100%, 30rem); }
+.khayma .ky-note .kick { margin: 0 0 .2rem; color: var(--lamp); }
+.khayma .ky-note .ky-inf { color: var(--paper); font-size: .98rem; line-height: 1.75; font-weight: 400; max-width: 30ch; text-shadow: 0 1px 10px rgba(0, 0, 0, .8); }
+.khayma .ky-t { top: 22vh; max-width: min(100%, 30rem); }
+.khayma .ky-note::before, .khayma .ky-t::before { content: ""; position: absolute; z-index: -1; pointer-events: none; inset: -20vh -6vw -16vh -12vw; background: radial-gradient(closest-side, rgba(4, 5, 12, .66), rgba(4, 5, 12, .3) 60%, rgba(4, 5, 12, 0)); }
+.khayma .ky-t .qt { font-size: clamp(1.45rem, 1.9vw + .6rem, 2.4rem); max-width: 20ch; text-shadow: 0 2px 26px rgba(2, 2, 8, .95); }
+@media (max-width: 640px) {
+  .khayma .ky-note { top: 9vh; left: 0; right: 0; max-width: 100%; }
+  .khayma .ky-t { top: 22vh; left: 0; right: 0; max-width: 100%; }
+  .khayma .ky-note::before { inset: -11vh 0 -6vh; background: linear-gradient(to bottom, rgba(4, 5, 12, .9) 60%, rgba(4, 5, 12, 0)); }
+  .khayma .ky-t::before { inset: -2vh 0 -8vh; background: linear-gradient(to bottom, rgba(4, 5, 12, .85) 60%, rgba(4, 5, 12, 0)); }
+  .khayma .ky-t .qt { font-size: 1.3rem; }
+}
+html:not(.fx-on) .khayma .ky-note::before, html:not(.fx-on) .khayma .ky-t::before { display: none; }
