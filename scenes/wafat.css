@@ -1,0 +1,19 @@
+/* الرحيل: dusk in a lane of Medina, then the lamplit room, then night at the door. The words keep to a right-hand column
+   over a soft dark scrim; the house, the lamp and al-Sadiq take the left and centre. On phones the words sit on top over
+   a scrim and the action keeps the lower half. One breakpoint (640px), as in the canvas. */
+.wafat .stage { background: #0a0b16; }
+.wafat .wf-t { top: 9vh; max-width: min(100%, 32rem); }
+.wafat .wf-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -26vh -6vw -20vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(8, 9, 20, .64), rgba(8, 9, 20, .32) 60%, rgba(8, 9, 20, 0));
+}
+.wafat .kick { color: var(--lamp); text-shadow: 0 1px 3px rgba(0, 0, 0, .9); }
+.wafat .cap { text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 2px 22px rgba(0, 0, 0, .8); }
+.wafat .qt { font-size: clamp(1.3rem, 1.4vw + .6rem, 2rem); line-height: 1.75; max-width: 26ch; text-shadow: 0 2px 26px rgba(2, 3, 8, .95); }
+@media (max-width: 640px) {
+  .wafat .wf-t { top: 10vh; left: 0; right: 0; max-width: 100%; }
+  .wafat .wf-t::before { inset: -12vh 0 -8vh; background: linear-gradient(to bottom, rgba(8, 9, 20, .88) 60%, rgba(8, 9, 20, 0)); }
+  .wafat .cap { font-size: .95rem; line-height: 1.8; }
+  .wafat .qt { font-size: 1.15rem; line-height: 1.8; max-width: none; }
+}
+html:not(.fx-on) .wafat .wf-t::before { display: none; }

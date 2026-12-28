@@ -1,0 +1,73 @@
+{
+"verse": {
+"verse_key": "11:86",
+"words": [
+{
+"position": 1,
+"char_type_name": "word",
+"text_imlaei_simple": "بَقِيَّتُ",
+"text_uthmani": "بَقِيَّتُ"
+},
+{
+"position": 2,
+"char_type_name": "word",
+"text_imlaei_simple": "ٱللَّهِ",
+"text_uthmani": "ٱللَّهِ"
+},
+{
+"position": 3,
+"char_type_name": "word",
+"text_imlaei_simple": "خَيْرٌ",
+"text_uthmani": "خَيْرٌ"
+},
+{
+"position": 4,
+"char_type_name": "word",
+"text_imlaei_simple": "لَّكُمْ",
+"text_uthmani": "لَّكُمْ"
+},
+{
+"position": 5,
+"char_type_name": "word",
+"text_imlaei_simple": "إِن",
+"text_uthmani": "إِن"
+},
+{
+"position": 6,
+"char_type_name": "word",
+"text_imlaei_simple": "كُنتُم",
+"text_uthmani": "كُنتُم"
+},
+{
+"position": 7,
+"char_type_name": "word",
+"text_imlaei_simple": "مُّؤْمِنِينَ",
+"text_uthmani": "مُّؤْمِنِينَ"
+},
+{
+"position": 8,
+"char_type_name": "word",
+"text_imlaei_simple": "وَمَآ",
+"text_uthmani": "وَمَآ"
+},
+{
+"position": 9,
+"char_type_name": "word",
+"text_imlaei_simple": "أَنَا۠",
+"text_uthmani": "أَنَا۠"
+},
+{
+"position": 10,
+"char_type_name": "word",
+"text_imlaei_simple": "عَلَيْكُم",
+"text_uthmani": "عَلَيْكُم"
+},
+{
+"position": 11,
+"char_type_name": "word",
+"text_imlaei_simple": "بِحَفِيظٍ",
+"text_uthmani": "بِحَفِيظٍ"
+}
+]
+}
+}

@@ -1,0 +1,24 @@
+/* الغلاف «السراج»: the teaching circle in the Prophet's Mosque at night. The title keeps to the right (RTL) over a
+   scrim; the courtyard, the lamplit arcade and the circle take the left. On scroll the camera comes down toward him and
+   the two quotes of al-Mufid replace the title. One breakpoint (640px) for the canvas layout and the captions. */
+.siraj .stage { background: #070913; }
+.siraj .stage::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to left, rgba(5, 7, 16, .84) 0%, rgba(5, 7, 16, .46) 34%, rgba(5, 7, 16, 0) 58%); }
+.siraj .cover-meta, .siraj .sr-title, .siraj .ov, .siraj .cover-hint { z-index: 2; }
+.siraj .cover-meta { color: var(--lamp); }
+.sr-title { position: absolute; top: 0; bottom: 0; right: max(6vw, var(--gut-r)); margin: auto 0; height: fit-content; max-width: min(calc(100% - 32px), 36rem); }
+.sr-k { margin: 0; font: 500 .85rem var(--f-ui); color: var(--lamp); letter-spacing: .02em; }
+.sr-name { margin: .2rem 0 0; font: 700 clamp(2.8rem, 5.6vw + .4rem, 6rem) / 1.3 var(--f-naskh); color: var(--pearl); text-shadow: 0 2px 34px rgba(0, 0, 0, .7); text-wrap: balance; }
+.sr-name span { display: block; }
+.sr-saw { margin: .1rem 0 0; font: 400 clamp(1.1rem, 1.2vw + .7rem, 1.7rem) var(--f-ruqaa); color: var(--gold-hi); }
+.sr-sub { margin: 1.1rem 0 0; font-size: 1.05em; line-height: 1.9; color: var(--fg); max-width: 30rem; text-wrap: pretty; text-shadow: 0 1px 12px rgba(0, 0, 0, .6); }
+.siraj .sr-q { top: 14vh; max-width: min(calc(100% - 32px), 34rem); }
+.siraj .sr-q .qt { font-size: clamp(1.3rem, 1.4vw + .6rem, 2.1rem); line-height: 1.75; max-width: 28ch; text-shadow: 0 2px 26px rgba(2, 3, 8, .95); }
+@media (max-width: 640px) {
+  .siraj .stage::after { background: linear-gradient(to bottom, rgba(5, 7, 16, .92) 0%, rgba(5, 7, 16, .66) 40%, rgba(5, 7, 16, 0) 58%); }
+  .sr-title { top: 13vh; bottom: auto; margin: 0; right: var(--gut-r); left: var(--gut); max-width: none; }
+  .sr-name { font-size: clamp(2.4rem, 11vw, 3.2rem); }
+  .siraj .sr-q { top: 9vh; left: var(--gut); right: var(--gut-r); }
+  .siraj .sr-q .qt { font-size: 1.15rem; line-height: 1.8; }
+}
+:root:not(.fx-on) .sr-title { position: relative; inset: auto; margin: 0 var(--gut-r) 0 var(--gut); }
+@media (min-width: 641px) { :root:not(.fx-on) .siraj .sr-q { margin: 0 max(4vw, var(--gut-r)) 0 auto; max-width: min(92vw, 34rem); } }

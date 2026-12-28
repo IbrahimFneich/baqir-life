@@ -1,0 +1,103 @@
+{
+"verse": {
+"verse_key": "7:128",
+"words": [
+{
+"position": 1,
+"char_type_name": "word",
+"text_imlaei_simple": "قَالَ",
+"text_uthmani": "قَالَ"
+},
+{
+"position": 2,
+"char_type_name": "word",
+"text_imlaei_simple": "مُوسَىٰ",
+"text_uthmani": "مُوسَىٰ"
+},
+{
+"position": 3,
+"char_type_name": "word",
+"text_imlaei_simple": "لِقَوْمِهِ",
+"text_uthmani": "لِقَوْمِهِ"
+},
+{
+"position": 4,
+"char_type_name": "word",
+"text_imlaei_simple": "ٱسْتَعِينُوا۟",
+"text_uthmani": "ٱسْتَعِينُوا۟"
+},
+{
+"position": 5,
+"char_type_name": "word",
+"text_imlaei_simple": "بِٱللَّهِ",
+"text_uthmani": "بِٱللَّهِ"
+},
+{
+"position": 6,
+"char_type_name": "word",
+"text_imlaei_simple": "وَٱصْبِرُوٓا۟",
+"text_uthmani": "وَٱصْبِرُوٓا۟"
+},
+{
+"position": 7,
+"char_type_name": "word",
+"text_imlaei_simple": "إِنَّ",
+"text_uthmani": "إِنَّ"
+},
+{
+"position": 8,
+"char_type_name": "word",
+"text_imlaei_simple": "ٱلْأَرْضَ",
+"text_uthmani": "ٱلْأَرْضَ"
+},
+{
+"position": 9,
+"char_type_name": "word",
+"text_imlaei_simple": "لِلَّهِ",
+"text_uthmani": "لِلَّهِ"
+},
+{
+"position": 10,
+"char_type_name": "word",
+"text_imlaei_simple": "يُورِثُهَا",
+"text_uthmani": "يُورِثُهَا"
+},
+{
+"position": 11,
+"char_type_name": "word",
+"text_imlaei_simple": "مَن",
+"text_uthmani": "مَن"
+},
+{
+"position": 12,
+"char_type_name": "word",
+"text_imlaei_simple": "يَشَآءُ",
+"text_uthmani": "يَشَآءُ"
+},
+{
+"position": 13,
+"char_type_name": "word",
+"text_imlaei_simple": "مِنْ",
+"text_uthmani": "مِنْ"
+},
+{
+"position": 14,
+"char_type_name": "word",
+"text_imlaei_simple": "عِبَادِهِۦ",
+"text_uthmani": "عِبَادِهِۦ"
+},
+{
+"position": 15,
+"char_type_name": "word",
+"text_imlaei_simple": "وَٱلْعَـٰقِبَةُ",
+"text_uthmani": "وَٱلْعَـٰقِبَةُ"
+},
+{
+"position": 16,
+"char_type_name": "word",
+"text_imlaei_simple": "لِلْمُتَّقِينَ",
+"text_uthmani": "لِلْمُتَّقِينَ"
+}
+]
+}
+}
